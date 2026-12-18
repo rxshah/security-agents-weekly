@@ -1,0 +1,20 @@
+{
+  "name": "security-agents-weekly",
+  "displayName": "Security agents weekly",
+  "version": "1.0.0",
+  "description": "Launches a read-only weekly cloud agent security audit of a bot fleet's code repo.",
+  "author": {
+    "name": "Rushabh Shah"
+  },
+  "homepage": "https://github.com/rxshah/security-agents-weekly",
+  "repository": "https://github.com/rxshah/security-agents-weekly",
+  "license": "MIT",
+  "keywords": [
+    "security-agents-weekly",
+    "grok-bot",
+    "security",
+    "weekly"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}
